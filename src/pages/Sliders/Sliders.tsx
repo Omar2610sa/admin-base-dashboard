@@ -136,7 +136,7 @@ const Slider = () => {
     return (
         <div className='flex flex-col gap-5 '>
             {/* BreadCrumb */}
-            <BreadCrumb path="Sliders" icon={Sliders} />
+            <BreadCrumb path="Sliders" icon={Sliders}  />
 
             {/* App Table */}
             <div>
@@ -144,6 +144,7 @@ const Slider = () => {
                 <DataTable columns={columns}
                     data={data}
                     searchColumnId="title"
+                    add
                     nameAdd="Slider"
                     addPath="/sliders/add" />
             </div>

@@ -23,10 +23,10 @@ const BreadCrumb = ({ path, pathEdit, pathAdd, icon: Icon, iconEdit: IconEdit }:
     return (
         <Breadcrumb>
             <BreadcrumbList>
-                <BreadcrumbItem className="flex justify-between gap-2 items-center">
+                <BreadcrumbItem className="flex justify-between gap-2 items-center ">
                     <Home className="text-foreground w-5 h-5" />
 
-                    <BreadcrumbLink className="text-lg text-foreground font-light" href="/">Home</BreadcrumbLink>
+                    <BreadcrumbLink className="text-lg text-foreground font-light hover:text-blue-900" href="/">Home</BreadcrumbLink>
                 </BreadcrumbItem>
                 <BreadcrumbSeparator />
                 <BreadcrumbItem className="flex justify-between gap-2 items-center">

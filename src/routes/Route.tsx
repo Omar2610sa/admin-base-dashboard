@@ -18,6 +18,10 @@ import Users from '@/pages/Users/Users';
 import Orders from '@/pages/Orders/Orders';
 import EditCoupons from '@/pages/Coupons/EditCoupons';
 import AddSlider from '@/pages/Sliders/AddSlider';
+import AddCoupons from '@/pages/Coupons/AddCoupons';
+import Packages from '@/pages/Packages/Packages';
+import EditPackages from '@/pages/Packages/EditPackages';
+import AddPackages from '@/pages/Packages/AddPackeges';
 
 const RoutePaths = () => {
     return (
@@ -52,8 +56,13 @@ const RoutePaths = () => {
 
                     <Route path="/orders" element={<Orders />} />
                     <Route path="/contacts" element={<Contacts />} />
+                    <Route path="/packages" element={<Packages />} />
+                    <Route path="/packages/add" element={<AddPackages />} />
+                    <Route path="/packages/edit/:id" element={<EditPackages />} />
+
                     <Route path="/gifts" element={<Gifts />} />
                     <Route path="/coupons" element={<Coupons />} />
+                    <Route path="/coupons/add" element={<AddCoupons />} />
                     <Route path="/coupons/edit/:id" element={<EditCoupons    />} />
                     <Route path="/applications" element={<HomePage />} />
                     <Route path="/countries" element={<Countries />} />

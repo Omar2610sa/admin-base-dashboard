@@ -15,7 +15,7 @@ import {
     SidebarMenuButton,
     SidebarMenuItem,
 } from "@/components/ui/sidebar"
-import { Home,  ContactIcon,  Flag, Building2Icon, Bell, BellMinus, SettingsIcon, Shield, Users, Sliders, GiftIcon, WalletCardsIcon, BadgeQuestionMark, GpuIcon, ShoppingBasketIcon } from "lucide-react"
+import { Home,  ContactIcon,  Flag, Building2Icon, Bell, BellMinus, SettingsIcon, Shield, Users, Sliders, GiftIcon, WalletCardsIcon, BadgeQuestionMark, GpuIcon, ShoppingBasketIcon, Package } from "lucide-react"
 
 import { Link, useLocation } from "react-router-dom"
 
@@ -44,6 +44,7 @@ const sidebarSections = [
     {
         label: "Earning",
         items: [
+            { name: "Packages", url: "/packages", icon: <Package /> },
             { name: "Gifts", url: "/gifts", icon: <GiftIcon /> },
             { name: "Coupons", url: "/coupons", icon: <WalletCardsIcon /> },
         ],

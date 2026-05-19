@@ -35,12 +35,14 @@ interface DataTableProps<TData, TValue> {
     searchColumnId?: string
     nameAdd?: string
     addPath?: string
+    add?: boolean
 }
 
 export function DataTable<TData, TValue>({
     columns,
     data,
     searchColumnId,
+    add,
     nameAdd,
     addPath
 }: DataTableProps<TData, TValue>) {
@@ -76,11 +78,15 @@ export function DataTable<TData, TValue>({
                     <FiltersBtns table={table} columnId={searchColumnId} />
                 )}
                 {/* Add Button */}
-                <Button
-                    onClick={() => addPath && navigate(addPath)}
-                    className="bg-sidebar-accent text-white p-4 ">
-                    <PlusCircle /> Add {nameAdd}
-                </Button>
+                {
+                    add && (
+
+                        <Button
+                            onClick={() => addPath && navigate(addPath)}
+                            className="bg-sidebar-accent text-white p-4 ">
+                            <PlusCircle /> Add {nameAdd}
+                        </Button>
+                    )}
             </div>
             <div className="overflow-hidden rounded-md border">
 

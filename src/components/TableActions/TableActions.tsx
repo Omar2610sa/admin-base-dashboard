@@ -15,7 +15,7 @@ import { SuccessAlert } from "@/components/Alerts/SuccessAlert"
 import { UnSuccessAlert } from "@/components/Alerts/UnSuccessAlert"
 
 interface TableActionsProps {
-    to: string
+    to?: string
     itemId: number | string
     itemName?: string
     endpoint?: string
@@ -62,9 +62,11 @@ const TableActions = ({
             <DropdownMenuContent>
                 <DropdownMenuLabel className="flex items-center text-xs justify-center">Actions</DropdownMenuLabel>
                 <DropdownMenuSeparator />
-                <Link to={to}>
-                    <DropdownMenuItem className="justify-center">Edit</DropdownMenuItem>
-                </Link>
+                {to && (
+                    <Link to={to}>
+                        <DropdownMenuItem className="justify-center">Edit</DropdownMenuItem>
+                    </Link>
+                )}
                 <DropdownMenuSeparator />
                 <DropdownMenuItem 
                     variant="destructive" 

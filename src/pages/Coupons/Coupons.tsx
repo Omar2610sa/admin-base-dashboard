@@ -115,7 +115,13 @@ const Coupons = () => {
         {
             accessorKey: "actions",
             header: "Actions",
-            cell: ({ row }) => <TableActions to={`/coupons/edit/${row.original.id.toString()}`} />
+            cell: ({ row }) => <TableActions to={`/coupons/edit/${row.original.id.toString()}`}
+                itemId={row.original.id}
+                itemName={row.original.name || "Slider"}
+                endpoint="/dashboard/admin/coupons"
+                onDeleteSuccess={() => {
+                    console.log("Slider deleted, refresh table")
+                }} />
         }
     ]
 
@@ -132,7 +138,7 @@ const Coupons = () => {
 
 
             {/* App Table */}
-            <DataTable columns={columns} data={data} searchColumnId="name" />
+            <DataTable columns={columns} data={data} searchColumnId="name" add addPath='/coupons/add' nameAdd='Coupons' />
 
         </div>
     )
