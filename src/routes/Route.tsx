@@ -23,6 +23,7 @@ import Packages from '@/pages/Packages/Packages';
 import EditPackages from '@/pages/Packages/EditPackages';
 import AddPackages from '@/pages/Packages/AddPackeges';
 import Settings from '@/pages/Settings/Settings';
+import Brands from '@/pages/Brands/Brands';
 
 const RoutePaths = () => {
     return (
@@ -58,6 +59,7 @@ const RoutePaths = () => {
                     <Route path="/orders" element={<Orders />} />
                     <Route path="/contacts" element={<Contacts />} />
                     <Route path="/packages" element={<Packages />} />
+                    <Route path="/brands" element={<Brands />} />
                     <Route path="/packages/add" element={<AddPackages />} />
                     <Route path="/packages/edit/:id" element={<EditPackages />} />
 

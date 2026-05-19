@@ -20,7 +20,7 @@ const Faqs = () => {
     const columns: ColumnDef<Faqs>[] = [
         {
             accessorKey: 'id',
-            header: "Id"
+            header: "ID"
         },
         {
             accessorKey: 'question',

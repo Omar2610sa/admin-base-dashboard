@@ -15,7 +15,7 @@ import {
     SidebarMenuButton,
     SidebarMenuItem,
 } from "@/components/ui/sidebar"
-import { Home, ContactIcon, Flag, Building2Icon, Bell, BellMinus, SettingsIcon, Shield, Users, Sliders, GiftIcon, WalletCardsIcon, BadgeQuestionMark, GpuIcon, ShoppingBasketIcon, Package } from "lucide-react"
+import { Home, ContactIcon, Flag, Building2Icon, Bell, BellMinus, SettingsIcon, Shield, Users, Sliders, GiftIcon, WalletCardsIcon, BadgeQuestionMark, GpuIcon, ShoppingBasketIcon, Package, LucideShoppingBag } from "lucide-react"
 
 import { Link, useLocation } from "react-router-dom"
 
@@ -39,6 +39,7 @@ const sidebarSections = [
         items: [
             { name: "Products", url: "/products", icon: <GpuIcon /> },
             { name: "Orders", url: "/orders", icon: <ShoppingBasketIcon /> },
+            { name: "Brands", url: "/brands", icon: <LucideShoppingBag /> },
         ],
     },
     {
