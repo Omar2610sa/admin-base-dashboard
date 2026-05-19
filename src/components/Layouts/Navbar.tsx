@@ -43,7 +43,6 @@ const Navbar = () => {
                 </div>
 
             </div>
-            {/* Dark toggle */}
             <div className='flex justify-between items-center gap-5'>
 
                 {/* Dark toggle */}

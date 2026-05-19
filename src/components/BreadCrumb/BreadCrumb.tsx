@@ -37,6 +37,7 @@ const BreadCrumb = ({ path, pathEdit, pathAdd, icon: Icon, iconEdit: IconEdit }:
                 {IconEdit && pathEdit && (
 
                     <BreadcrumbItem className="flex justify-between gap-2 items-center">
+                        <BreadcrumbSeparator />
 
                         <IconEdit className="w-5 h-5 text-foreground" />
                         <BreadcrumbPage className="text-lg text-foreground font-medium ">{pathEdit}</BreadcrumbPage>

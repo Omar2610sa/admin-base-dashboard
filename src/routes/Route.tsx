@@ -22,6 +22,7 @@ import AddCoupons from '@/pages/Coupons/AddCoupons';
 import Packages from '@/pages/Packages/Packages';
 import EditPackages from '@/pages/Packages/EditPackages';
 import AddPackages from '@/pages/Packages/AddPackeges';
+import Settings from '@/pages/Settings/Settings';
 
 const RoutePaths = () => {
     return (
@@ -71,6 +72,7 @@ const RoutePaths = () => {
                     <Route path="/role" element={<Role />} />
                     <Route path="/users" element={<Users />} />
                     <Route path="/cities" element={<Cities />} />
+                    <Route path="/settings" element={<Settings />} />
                 </Route>
             </Route>
 

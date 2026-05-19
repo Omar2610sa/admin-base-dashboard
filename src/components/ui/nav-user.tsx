@@ -20,6 +20,7 @@ import {
   useSidebar,
 } from "@/components/ui/sidebar"
 import { ChevronDown, LogOutIcon, User } from "lucide-react"
+import { useNavigate } from "react-router-dom"
 
 export function NavUser({
   user,
@@ -31,6 +32,14 @@ export function NavUser({
   }
 }) {
   const { isMobile } = useSidebar()
+
+  const navigate = useNavigate()
+  // HandleLogut
+  const handleLogout = async () => {
+    localStorage.removeItem('token_bablyon');
+    navigate('/login');
+  };
+
 
   return (
     <SidebarMenu>
@@ -71,14 +80,14 @@ export function NavUser({
               </div>
             </DropdownMenuLabel>
             <DropdownMenuSeparator />
-              <DropdownMenuItem>
-                <User
-                />
-                Profile
-              </DropdownMenuItem>
+            <DropdownMenuItem>
+              <User
+              />
+              Profile
+            </DropdownMenuItem>
 
             <DropdownMenuSeparator />
-            <DropdownMenuItem variant="destructive">
+            <DropdownMenuItem onClick={handleLogout} variant="destructive">
               <LogOutIcon
               />
               Log out

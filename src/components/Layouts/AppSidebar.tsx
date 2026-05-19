@@ -15,7 +15,7 @@ import {
     SidebarMenuButton,
     SidebarMenuItem,
 } from "@/components/ui/sidebar"
-import { Home,  ContactIcon,  Flag, Building2Icon, Bell, BellMinus, SettingsIcon, Shield, Users, Sliders, GiftIcon, WalletCardsIcon, BadgeQuestionMark, GpuIcon, ShoppingBasketIcon, Package } from "lucide-react"
+import { Home, ContactIcon, Flag, Building2Icon, Bell, BellMinus, SettingsIcon, Shield, Users, Sliders, GiftIcon, WalletCardsIcon, BadgeQuestionMark, GpuIcon, ShoppingBasketIcon, Package } from "lucide-react"
 
 import { Link, useLocation } from "react-router-dom"
 
@@ -81,7 +81,7 @@ const sidebarSections = [
     {
         label: "Settings",
         items: [
-            { name: "Settings", url: "/setting", icon: <SettingsIcon /> },
+            { name: "Settings", url: "/settings", icon: <SettingsIcon /> },
         ],
     },
 ];
@@ -133,13 +133,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
 
             {/* Sidebar Content */}
             <SidebarContent className="scrollbar-thumb-sidebar-accent scrollbar-thin">
-                {/* <NavMain items={data.navMain} />
-                <SidebarSeparator />
-                <NavCommuications commuications={data.commuications} />
-                <SidebarSeparator />
-                <NavCountries countries={data.countries} />
-                <SidebarSeparator />
-                <NavNotifications notifications= {data.notifications} /> */}
+
                 {sidebarSections.map((section) => (
                     <SidebarGroup key={section.label}>
 
