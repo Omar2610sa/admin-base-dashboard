@@ -205,11 +205,7 @@ const EditCoupons = () => {
     }
   };
 
-  const couponCodeOptions = (couponsList || []).map((item) => ({
-    id: item.id,
-    label: item.code,
-    value: item.code,
-  }));
+
 
   return (
     <div className="flex flex-col gap-5">

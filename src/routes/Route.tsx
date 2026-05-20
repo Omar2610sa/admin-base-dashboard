@@ -5,7 +5,8 @@ import HomePage from '@/pages/Home/HomePage';
 
 import { Routes, Route } from "react-router-dom";
 import ProtectRoute from './ProtectRoute';
-import Contacts from '@/pages/Contacts/Contacts';
+import type Contacts from '@/pages/Contacts/Contacts';
+
 import Role from '@/pages/Role/Role';
 import Cities from '@/pages/Cities/Cities';
 import Countries from '@/pages/Countries/Countries';

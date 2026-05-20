@@ -89,13 +89,7 @@ const Cities = () => {
     }
 
 
-    const citiesList = cities?.map((element) => (
-        {
-            name: element.name,
-            phone_code: element.country.phone_code,
-            phone_number_limit: element.country.phone_number_limit,
-        }
-    ))
+
 
 
     const data: Cities[] = cities || []; console.log(data)

@@ -1,12 +1,8 @@
 // Example.tsx - مثال اختبار مع dummy data
-import React, { useState } from "react";
+
 import { type ColumnDef } from "@tanstack/react-table";
-import CustomTable from "@/components/app/base-table/CustomTable";
 
 
-
-
-import logo from "@/assets/logoo.png";
 import { ArrowUpDown, ContactIcon } from "lucide-react";
 import { DataTable } from "@/components/app/base-table/data-table";
 import BreadCrumb from "@/components/BreadCrumb/BreadCrumb";
@@ -88,8 +84,11 @@ export const Contacts = () => {
     {
       accessorKey: 'actions',
       header: 'Actions',
-      cell: () => <TableActions />
+      cell: ({ row }) => (
+        <TableActions itemId={row.original.id} />
+      )
     }
+
   ]
   // Featching Data
   const { data: contacts, loading } = useFetch<Contacts[]>("/dashboard/admin/contacts");

@@ -1,7 +1,7 @@
 import BreadCrumb from '@/components/BreadCrumb/BreadCrumb'
 import type { ColumnDef } from '@tanstack/react-table'
 import { BadgeQuestionMark } from 'lucide-react'
-import React from 'react'
+
 import { ActiveStatusCell } from '../Countries/Countries'
 import Loading from '@/components/Loading'
 import useFetch from '@/hooks/useFetch'
@@ -43,8 +43,14 @@ const Faqs = () => {
         {
             accessorKey: "actions",
             header: "Actions",
-            cell: ({ row }) => <TableActions to={`/sliders/edit/${row.original.id.toString()}`} />
+            cell: ({ row }) => (
+                <TableActions
+                    to={`/sliders/edit/${row.original.id.toString()}`}
+                    itemId={row.original.id}
+                />
+            )
         }
+
     ]
 
     // Fetching Data

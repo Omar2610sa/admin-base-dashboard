@@ -1,6 +1,6 @@
 import BreadCrumb from '@/components/BreadCrumb/BreadCrumb'
 import { SettingsIcon } from 'lucide-react'
-import * as Yup from 'yup';
+
 
 
 const Settings = () => {

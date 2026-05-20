@@ -5,10 +5,11 @@ import { type ColumnDef } from "@tanstack/react-table";
 
 import useFetch from "@/hooks/useFetch"
 import { useState } from 'react';
+
 import { DataTable } from '@/components/app/base-table/data-table';
 import Loading from '@/components/Loading';
 import TableActions from '@/components/TableActions/TableActions';
-import ActiveSwitcher from '@/components/ActiveSwitcher';
+
 
 interface Countries {
     id: number;
@@ -24,7 +25,8 @@ interface Countries {
 }
 
 export const ActiveStatusCell = ({ isActive }: { isActive: boolean }) => {
-    const [isChecked, setIsChecked] = useState(isActive)
+    const [isChecked] = useState(isActive)
+
 
     return (
         <div className='flex justify-center gap-6 items-center'>
@@ -80,8 +82,11 @@ const Countries = () => {
         {
             accessorKey: "actions",
             header: "Actions",
-            cell: () => <TableActions />
+            cell: ({ row }) => (
+                <TableActions itemId={row.original.id} />
+            )
         }
+
     ]
 
     const { data: countries, loading } = useFetch<Countries[]>("/dashboard/admin/countries");
