@@ -3,7 +3,8 @@ import ImagePreviewCell from '@/components/ImagePreviewCell/ImagePreviewCell'
 import { Button } from '@/components/ui/button'
 import type { ColumnDef } from '@tanstack/react-table'
 import { ArrowUpDown, UsersIcon } from 'lucide-react'
-import React, { useState } from 'react'
+import { useState } from 'react'
+
 import { ActiveStatusCell } from '../Countries/Countries'
 import TableActions from '@/components/TableActions/TableActions'
 import Loading from '@/components/Loading'
@@ -26,7 +27,9 @@ interface Users {
 }
 
 export const BanStatusCell = ({ isActive }: { isActive: boolean }) => {
-    const [isChecked, setIsChecked] = useState(isActive)
+    const [isChecked] = useState(isActive)
+
+
 
     return (
         <div className='flex justify-center gap-6 items-center'>
@@ -105,7 +108,13 @@ const Users = () => {
         {
             accessorKey: "actions",
             header: "Actions",
-            cell: ({ row }) => <TableActions to={`/sliders/edit/${row.original.id.toString()}`} />
+            cell: ({ row }) => (
+                <TableActions
+                    to={`/sliders/edit/${row.original.id.toString()}`}
+                    itemId={row.original.id}
+                />
+            )
+
         }
     ]
 
