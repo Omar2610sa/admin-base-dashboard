@@ -23,7 +23,7 @@ import {
 // import { Button } from "@/components/ui/button"
 import { DataTablePagination } from "@/components/TablePagination"
 import { useState } from "react"
-import { Input } from "@/components/ui/input"
+
 import { PlusCircle, SearchXIcon } from "lucide-react"
 import FiltersBtns from "@/components/FiltersBtns/FiltersBtns"
 import { Button } from "@/components/ui/button"

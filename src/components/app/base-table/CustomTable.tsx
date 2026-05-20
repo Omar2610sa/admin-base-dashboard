@@ -1,5 +1,6 @@
 // src/components/CustomTable.tsx
 import React, { useMemo } from "react";
+
 import {
     useReactTable,
     getCoreRowModel,
@@ -21,8 +22,7 @@ interface CustomTableProps<T> {
         from?: number;
         to?: number;
     };
-    onPageChange?: (page: number) => void;
-    onPerPageChange?: (perPage: number) => void;
+
 }
 
 export const CustomTable = React.forwardRef<
@@ -30,7 +30,8 @@ export const CustomTable = React.forwardRef<
     CustomTableProps<any>
 >(
     (
-        { columns, data, metas, onPageChange, onPerPageChange },
+        { columns, data, metas },
+
         ref
     ) => {
 

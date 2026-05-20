@@ -3,7 +3,7 @@ import { useFormikContext } from 'formik';
 import { Image as ImageIcon, Video as VideoIcon, Loader2, AlertCircle } from 'lucide-react';
 import api from '@/APis/Axios';
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
+
 
 type UploadKind = 'image' | 'video';
 
@@ -107,12 +107,14 @@ export default function MediaUpload({
                 const formData = new FormData();
 
                 formData.append('file', file);
-                formData.append('model', model);
-                formData.append('attachment_type', attachmentType);
+                if (model) formData.append('model', model);
+                if (attachmentType) formData.append('attachment_type', attachmentType);
 
-                const res = await api.post(uploadEndpoint, formData, {
-                    headers: { 'Content-Type': 'multipart/form-data' },
-                });
+
+                // ApiClient may not support explicit generics/overloads for the config argument.
+                // Send formData directly and let Axios infer the content-type.
+                const res = await api.post(uploadEndpoint, formData);
+
 
                 if (res.data) {
                     const uploadedMedia = res.data?.data || res.data;
@@ -142,6 +144,7 @@ export default function MediaUpload({
             }
         },
         [maxSizeBytes, name, setFieldValue, uploadEndpoint, model, attachmentType]
+
     );
 
     const inputId = React.useId();
