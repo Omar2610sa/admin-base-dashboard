@@ -1,4 +1,3 @@
-// Example.tsx - مثال اختبار مع dummy data
 
 import { type ColumnDef } from "@tanstack/react-table";
 

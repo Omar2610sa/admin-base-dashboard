@@ -1,7 +1,8 @@
-import React from 'react'
+
 import { Input } from '../ui/input'
 
 const FiltersBtns = ({ table, columnId }: { table: any, columnId: string }) => {
+
     
     return (
         <>

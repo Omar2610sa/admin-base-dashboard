@@ -8,7 +8,6 @@ import {
 
     type ColumnDef,
 } from "@tanstack/react-table";
-import {DataTablePagination} from "@/components/TablePagination";
 // import GlobalsIcon from "./Globals/GlobalsIcon";
 
 interface CustomTableProps<T> {
@@ -27,10 +26,10 @@ interface CustomTableProps<T> {
 
 export const CustomTable = React.forwardRef<
     HTMLDivElement,
-    CustomTableProps<any>
+    CustomTableProps<number>
 >(
     (
-        { columns, data, metas },
+        { columns, data },
 
         ref
     ) => {

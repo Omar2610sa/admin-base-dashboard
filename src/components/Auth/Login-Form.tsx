@@ -38,8 +38,9 @@ export function LoginForm({
     const navigate = useNavigate();
 
 
-    const handleSubmit = async (e) => {
+    const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
+
         setLoading(true);
 
         try {
@@ -55,7 +56,8 @@ export function LoginForm({
             navigate('/');
         } catch (error) {
             console.error('Login error:', error);
-            UnSuccessAlert();
+            UnSuccessAlert({ title: 'Login failed' });
+
         } finally {
             setLoading(false);
         }

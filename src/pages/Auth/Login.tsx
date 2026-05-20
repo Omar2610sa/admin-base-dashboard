@@ -1,5 +1,4 @@
 import { LoginForm } from '@/components/Auth/Login-Form'
-import React from 'react'
 
 const Login = () => {
     return (
