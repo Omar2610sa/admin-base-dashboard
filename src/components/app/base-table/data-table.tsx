@@ -70,8 +70,8 @@ export function DataTable<TData, TValue>({
 
     const navigate = useNavigate();
     return (
-        <div>
-            <div className="flex items-center justify-between">
+        <div className="flex flex-col gap-5 md:gap-0">
+            <div className="flex flex-col md:flex-row items-start md:items-center md:justify-between">
 
                 {/* Filters */}
                 {searchColumnId && (

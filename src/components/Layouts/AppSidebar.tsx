@@ -39,7 +39,7 @@ const sidebarSections = [
     {
         label: "Products",
         items: [
-            { name: "Products", url: "/products", icon: <GpuIcon /> },
+            // { name: "Products", url: "/products", icon: <GpuIcon /> },
             { name: "Orders", url: "/orders", icon: <ShoppingBasketIcon /> },
             { name: "Brands", url: "/brands", icon: <LucideShoppingBag /> },
         ],
