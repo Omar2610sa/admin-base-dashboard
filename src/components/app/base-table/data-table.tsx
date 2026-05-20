@@ -99,7 +99,7 @@ export function DataTable<TData, TValue>({
                             <TableRow key={headerGroup.id}>
                                 {headerGroup.headers.map((header) => {
                                     return (
-                                        <TableHead className="text-sidebar-accent  text-center " key={header.id}>
+                                        <TableHead className="text-sidebar-accent font-bold  text-center " key={header.id}>
                                             {header.isPlaceholder
                                                 ? null
                                                 : flexRender(

@@ -24,6 +24,7 @@ import EditPackages from '@/pages/Packages/EditPackages';
 import AddPackages from '@/pages/Packages/AddPackeges';
 import Settings from '@/pages/Settings/Settings';
 import Brands from '@/pages/Brands/Brands';
+import Profile from '@/pages/Profile/Profile';
 
 const RoutePaths = () => {
     return (
@@ -46,6 +47,7 @@ const RoutePaths = () => {
                     <Route path="/home" element={<HomePage />} />
                     <Route path="/" element={<HomePage />} />
 
+                    <Route path="/profile" element={<Profile />} />
                     {/* Placeholder routes to keep sidebar navigation functional */}
                     {/* Sliders */}
                     <Route path="/sliders" element={<Slider />} />

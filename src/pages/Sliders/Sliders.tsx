@@ -45,6 +45,7 @@ const columns: ColumnDef<Slider>[] = [
             return (
                 <Button
                     variant="ghost"
+                    className="font-bold"
                     onClick={() => column.toggleSorting(column.getIsSorted() === "asc")}
                 >
                     Title
@@ -60,6 +61,7 @@ const columns: ColumnDef<Slider>[] = [
             return (
                 <Button
                     variant="ghost"
+                    className="font-bold"
                     onClick={() => column.toggleSorting(column.getIsSorted() === "asc")}
                 >
                     Discount

@@ -35,7 +35,7 @@ const HomePage = () => {
             <CardBanner title="Welcome Back" description="Here's what's happening with your Website today." />
 
             {/* Tablist */}
-            <Tablist value={activeTab} onValueChange={(v) => setActiveTab(v as 'all' | 'users' | 'layouts')} />
+            {/* <Tablist value={activeTab} onValueChange={(v) => setActiveTab(v as 'all' | 'users' | 'layouts')} /> */}
 
 
             {/* Cards */}

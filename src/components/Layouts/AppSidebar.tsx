@@ -23,7 +23,7 @@ import { Link, useLocation } from "react-router-dom"
 import { SidebarInset, SidebarTrigger } from '../ui/sidebar'
 
 
-const data = { user: { name: "omar", email: "m@example.com", avatar: "/avatars/shadcn.jpg", }, }
+const data = { user: { name: "omar", email: "admin@info.com", avatar: "/avatars/shadcn.jpg", }, }
 
 const sidebarSections = [
     {
@@ -109,7 +109,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
             <SidebarHeader>
                 <SidebarMenu>
                     <SidebarMenuItem className="flex items-center justify-between gap-5" >
-                        <SidebarMenuButton size="lg" asChild className="flex items-center justify-between gap-2 group-data-[collapsible=icon]:hidden">
+                        <SidebarMenuButton size="lg" asChild className="flex items-center justify-between hover:bg-sidebar-accent rounded-2xl  gap-2 group-data-[collapsible=icon]:hidden">
                             <Link to="/">
                                 <div className="flex aspect-square size-8   items-center justify-center rounded-full bg-sidebar-accent text-sidebar-primary-foreground">
                                     SA
