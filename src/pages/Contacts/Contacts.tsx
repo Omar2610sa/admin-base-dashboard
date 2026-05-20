@@ -1,7 +1,4 @@
-
 import { type ColumnDef } from "@tanstack/react-table";
-
-
 import { ArrowUpDown, ContactIcon } from "lucide-react";
 import { DataTable } from "@/components/app/base-table/data-table";
 import BreadCrumb from "@/components/BreadCrumb/BreadCrumb";
@@ -12,7 +9,7 @@ import Loading from "@/components/Loading";
 import useFetch from "@/hooks/useFetch";
 import { Button } from "@/components/ui/button";
 
-interface Contacts {
+interface Contact {
   id: number;
   full_name: string;
   email: string;
@@ -26,7 +23,7 @@ interface Contacts {
 
 export const Contacts = () => {
 
-  const columns: ColumnDef<Contacts>[] = [
+  const columns: ColumnDef<Contact>[] = [
     {
       accessorKey: "image",
       header: "Image",
@@ -90,9 +87,9 @@ export const Contacts = () => {
 
   ]
   // Featching Data
-  const { data: contacts, loading } = useFetch<Contacts[]>("/dashboard/admin/contacts");
+  const { data: contacts, loading } = useFetch<Contact[]>("/dashboard/admin/contacts");
 
-  const data: Contacts[] = contacts || [];
+  const data: Contact[] = contacts || [];
 
   if (loading) return <Loading />
 

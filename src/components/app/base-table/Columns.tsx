@@ -1,6 +1,5 @@
 "use client"
 
-import { cn } from "@/lib/utils"
 import { type ColumnDef } from "@tanstack/react-table"
 
 
@@ -17,7 +16,6 @@ import {
 } from "@/components/ui/dropdown-menu"
 
 import { ArrowUpDown } from "lucide-react"
-import ActiveSwitcher from "@/components/ActiveSwitcher"
 import ShowDialog from "@/components/ShowDialog"
 
 export type AppTable = {

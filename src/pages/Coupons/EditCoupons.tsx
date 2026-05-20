@@ -121,9 +121,9 @@ const EditCoupons = () => {
     couponId ? `/dashboard/admin/coupons/${couponId}` : ''
   );
 
-  const { data: couponsList } = useFetch<Array<{ id: number; code: string }>>(
-    '/dashboard/admin/coupons?limit=1000'
-  );
+  // const { data: couponsList } = useFetch<Array<{ id: number; code: string }>>(
+  //   '/dashboard/admin/coupons?limit=1000'
+  // );
 
   if (loading) return <Loading />;
 
