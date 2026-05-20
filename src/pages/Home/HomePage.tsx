@@ -9,13 +9,39 @@ import {
 
 } from "@/components/ui/breadcrumb"
 import { useState } from "react"
-import { Home } from "lucide-react"
+import { GiftIcon, Home, Layout, User } from "lucide-react"
 
 // className='grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-4 gap-4'
 
 const HomePage = () => {
     const [activeTab, setActiveTab] = useState<'all' | 'users' | 'layouts'>('all')
 
+    
+
+// Tabs
+const tabs = [
+    {
+        name: 'All',
+        value: 'all',
+        icon: Layout,
+        iconBg: "bg-red-500/30",
+        iconColor: "text-red-500",
+
+    },
+
+    {
+        name: 'Layouts',
+        value: 'layouts',
+        icon: GiftIcon,
+
+    },
+    {
+        name: 'Users',
+        value: 'users',
+        icon: User,
+
+    },
+]
 
     return (
 
@@ -35,7 +61,7 @@ const HomePage = () => {
             <CardBanner title="Welcome Back" description="Here's what's happening with your Website today." />
 
             {/* Tablist */}
-            {/* <Tablist value={activeTab} onValueChange={(v) => setActiveTab(v as 'all' | 'users' | 'layouts')} /> */}
+            <Tablist value={activeTab} tabs={tabs} onValueChange={(v) => setActiveTab(v as 'all' | 'users' | 'layouts')} />
 
 
             {/* Cards */}

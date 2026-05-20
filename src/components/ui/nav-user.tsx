@@ -19,8 +19,10 @@ import {
   SidebarMenuItem,
   useSidebar,
 } from "@/components/ui/sidebar"
+import useFetch from "@/hooks/useFetch"
 import { ChevronDown, LogOutIcon, User } from "lucide-react"
 import { useNavigate } from "react-router-dom"
+import { Skeleton } from "./skeleton"
 
 export function NavUser({
   user,
@@ -40,7 +42,11 @@ export function NavUser({
     navigate('/login');
   };
 
-
+  interface Profile {
+    full_name: string
+    email: string
+  }
+  const { data: profile } = useFetch<Profile>("/dashboard/admin/profile")
 
 
   return (
@@ -57,8 +63,20 @@ export function NavUser({
                 <AvatarFallback className="rounded-lg text-white bg-sidebar-accent">SA</AvatarFallback>
               </Avatar>
               <div className="grid flex-1 text-left text-sm leading-tight">
-                <span className="truncate font-medium">{user.name}</span>
-                <span className="truncate text-xs">{user.email}</span>
+                {
+                  profile?.full_name ?
+                    <span className="truncate font-medium">{profile?.full_name}</span>
+                    :
+                    <Skeleton className="h-4 mt-1 w-10" />
+
+                }
+                {
+                  profile?.email ?
+                    <span className="truncate text-xs">{profile?.email}</span>
+                    :
+                    <Skeleton className="h-4 mt-1 w-full" />
+
+                }
               </div>
               <ChevronDown className="ml-auto size-4" />
             </SidebarMenuButton>

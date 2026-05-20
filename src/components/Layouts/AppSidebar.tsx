@@ -21,6 +21,8 @@ import { Link, useLocation } from "react-router-dom"
 
 
 import { SidebarInset, SidebarTrigger } from '../ui/sidebar'
+import { Skeleton } from "../ui/skeleton"
+import useFetch from "@/hooks/useFetch"
 
 
 const data = { user: { name: "omar", email: "admin@info.com", avatar: "/avatars/shadcn.jpg", }, }
@@ -88,11 +90,15 @@ const sidebarSections = [
 ];
 
 
+interface Profile {
+    full_name: string
+}
 
 
 
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
+    const { data: profile } = useFetch<Profile>("/dashboard/admin/profile")
 
     const location = useLocation()
     const pathname = location.pathname;
@@ -116,7 +122,13 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
                                 </div>
                                 <div className="grid flex-1 text-left text-sm leading-tight">
                                     <span className="truncate font-medium">Dashboard</span>
-                                    <span className="truncate text-xs">Super Admin</span>
+                                    <div>
+
+                                        {
+
+                                            profile?.full_name ? <span className="truncate text-xs">{profile?.full_name}</span> : <Skeleton className="h-4 mt-1 w-10" />
+                                        }
+                                    </div>
                                 </div>
                             </Link>
                         </SidebarMenuButton>

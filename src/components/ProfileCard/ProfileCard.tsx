@@ -5,6 +5,7 @@ interface ProfileCardProps {
     name: string;
     email: string;
     phone: string;
+    gender: string
     avatar?: string;
     initials?: string;
 }
@@ -13,11 +14,12 @@ export function ProfileCard({
     name,
     email,
     phone,
+    gender,
     avatar,
     initials = "SA",
 }: ProfileCardProps) {
     return (
-        <Card className="w-full bg-card max-w-sm text-foreground border-slate-700">
+        <Card className="w-full h-fit py-8 bg-card max-w-sm text-foreground mt-16 border-slate-700">
             <CardHeader className="space-y-4 pb-2">
                 <div className="flex justify-between  items-center gap-4">
                     <Avatar className="h-20 w-20">
@@ -50,6 +52,10 @@ export function ProfileCard({
                         <div className="flex justify-between items-start gap-4">
                             <span className="text-slate-700 dark:text-slate-300">Phone :</span>
                             <span className=" font-medium text-right">{phone}</span>
+                        </div>
+                        <div className="flex justify-between items-start gap-4">
+                            <span className="text-slate-700 dark:text-slate-300">Gender :</span>
+                            <span className=" font-medium text-right">{gender}</span>
                         </div>
                     </div>
                 </div>

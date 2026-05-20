@@ -1,6 +1,6 @@
 import React from 'react'
 import type { LucideIcon } from 'lucide-react'
-import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 
 export type TabConfig = {
     name: string
@@ -8,6 +8,7 @@ export type TabConfig = {
     icon?: LucideIcon
     iconBg?: string
     iconColor?: string
+    content?: React.ReactNode
 }
 
 type TablistProps = {
@@ -15,7 +16,6 @@ type TablistProps = {
     value: string
     onValueChange: (value: string) => void
     maxWidth?: string
-    
 }
 
 const Tablist = ({
@@ -26,7 +26,7 @@ const Tablist = ({
 }: TablistProps) => {
     return (
         <div className={`w-full ${maxWidth}`}>
-            <Tabs value={value} onValueChange={onValueChange} className='gap-6'>
+            <Tabs  value={value} onValueChange={onValueChange} className='gap-6'>
                 <TabsList className='w-full p-5'>
                     {tabs.map(({ icon: Icon, name, value: tabValue }) => (
                         <TabsTrigger
@@ -39,6 +39,12 @@ const Tablist = ({
                         </TabsTrigger>
                     ))}
                 </TabsList>
+
+                {tabs.map(({ value: tabValue, content }) => (
+                    <TabsContent key={tabValue} value={tabValue}>
+                        {content}
+                    </TabsContent>
+                ))}
             </Tabs>
         </div>
     )

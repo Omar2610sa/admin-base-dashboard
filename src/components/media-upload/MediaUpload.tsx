@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { useFormikContext } from 'formik';
-import {  Image as ImageIcon, Video as VideoIcon, Loader2, AlertCircle } from 'lucide-react';
+import { Image as ImageIcon, Video as VideoIcon, Loader2, AlertCircle } from 'lucide-react';
 import api from '@/APis/Axios';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
