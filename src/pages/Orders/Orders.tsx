@@ -27,6 +27,7 @@ const Orders = () => {
 
     const columns: ColumnDef<Orders>[] = [
         {
+            
             accessorKey: "image",
             header: "Image",
             cell: ({ row }) => (
