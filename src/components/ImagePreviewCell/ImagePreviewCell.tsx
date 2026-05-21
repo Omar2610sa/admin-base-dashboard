@@ -21,7 +21,7 @@ const ImagePreviewCell = ({ imageUrl, alt = "preview" }: ImagePreviewCellProps) 
             >
                 <img
                     src={imageUrl}
-                    className="size-14  rounded-full mx-auto bg-slate-100 object-contain"
+                    className="size-12 xl:size-14  rounded-full mx-auto bg-gray-50 object-contain"
                     alt={alt}
                 />
 

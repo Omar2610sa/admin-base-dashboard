@@ -3,11 +3,11 @@ import ImagePreviewCell from '@/components/ImagePreviewCell/ImagePreviewCell'
 import { Button } from '@/components/ui/button'
 import type { ColumnDef } from '@tanstack/react-table'
 import { ArrowUpDown, WalletCardsIcon } from 'lucide-react'
-import { ActiveStatusCell } from '../Countries/Countries'
 import useFetch from '@/hooks/useFetch'
 import Loading from '@/components/Loading'
 import { DataTable } from '@/components/app/base-table/data-table'
 import TableActions from '@/components/TableActions/TableActions'
+import ActiveStatusCell from '@/components/ActiveStatusCell/ActiveStatusCell'
 
 
 

@@ -160,7 +160,8 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
                             {section.items.map((item) => (
                                 <SidebarMenuItem className="py-0.5" key={item.name}>
                                     <SidebarMenuButton isActive={isActive(item.url)} asChild tooltip={item.name}>
-                                        <Link to={item.url}>
+        
+                                        <Link  to={item.url}>
                                             {item.icon}
                                             <span>{item.name}</span>
                                         </Link>

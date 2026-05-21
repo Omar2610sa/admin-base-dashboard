@@ -22,7 +22,7 @@ import {
 } from "@/components/ui/table"
 // import { Button } from "@/components/ui/button"
 import { DataTablePagination } from "@/components/TablePagination"
-import { useState } from "react"
+import { useMemo, useState } from "react"
 
 import { PlusCircle, SearchXIcon } from "lucide-react"
 import FiltersBtns from "@/components/FiltersBtns/FiltersBtns"
@@ -68,6 +68,29 @@ export function DataTable<TData, TValue>({
         },
     })
 
+
+    // map column id -> header key للشاشات الصغيرة
+    const headerMap = useMemo(() => {
+        const map: Record<string, string> = {};
+        const groups = table.getHeaderGroups();
+
+        if (groups.length) {
+            groups[0].headers.forEach((h) => {
+                const header = h.column.columnDef.header;
+
+                if (typeof header === "string") {
+                    map[h.column.id] = header;
+                }
+            });
+        }
+
+        return map;
+    }, [table]);
+
+    const rows = table.getRowModel().rows;
+    const isEmpty = rows.length === 0;
+
+
     const navigate = useNavigate();
     return (
         <div className="flex flex-col gap-5 md:gap-0">
@@ -88,10 +111,7 @@ export function DataTable<TData, TValue>({
                         </Button>
                     )}
             </div>
-            <div className="overflow-hidden rounded-md border">
-
-
-
+            <div className="overflow-hidden hidden md:block rounded-md border">
                 {/* Table */}
                 <Table className=" text-center ">
                     <TableHeader >
@@ -137,6 +157,56 @@ export function DataTable<TData, TValue>({
 
                 </Table>
 
+            </div>
+
+            <div className="space-y-3 md:hidden">
+
+                {!isEmpty ? (
+                    <div className="space-y-6">
+
+                        {rows.map((row) => (
+                            <div
+                                key={row.id}
+                                className="rounded-xl border border-sidebar-accent bg-card shadow-sm"
+                            >
+                                {row.getVisibleCells().map((cell) => (
+                                    <div
+                                        key={cell.id}
+                                        className="px-4 py-3 flex items-center justify-between gap-3 border-b last:border-b-0 border-gray-100 dark:border-gray-800"
+                                    >
+
+                                        {/* التسمية */}
+                                        <span className="text-xs font-medium text-gray-500 dark:text-gray-400">
+                                            {headerMap[cell.column.id] || cell.column.id}
+                                        </span>
+
+                                        {/* القيمة */}
+                                        <div className="flex-1 text-end">
+                                            <div className="text-sm text-gray-900 dark:text-gray-100 truncate">
+                                                {flexRender(
+                                                    cell.column.columnDef.cell,
+                                                    cell.getContext()
+                                                )}
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                ))}
+                            </div>
+                        ))}
+
+                    </div>
+                ) : (
+                    <div className="w-full flex flex-col gap-4 bg-white dark:bg-gray-900 items-center justify-center min-h-60 py-10 rounded-xl border border-dashed border-gray-300 dark:border-gray-600">
+
+                        {/* <GlobalsIcon name="NoData" /> */}
+
+                        <h3 className="font-medium text-primary uppercase dark:!text-secondary text-sm">
+                            No Data
+                        </h3>
+
+                    </div>
+                )}
             </div>
             <div className="mt-3">
 

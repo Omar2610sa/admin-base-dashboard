@@ -4,11 +4,12 @@ import { Flag } from 'lucide-react'
 import { type ColumnDef } from "@tanstack/react-table";
 
 import useFetch from "@/hooks/useFetch"
-import { useState } from 'react';
 
 import { DataTable } from '@/components/app/base-table/data-table';
 import Loading from '@/components/Loading';
 import TableActions from '@/components/TableActions/TableActions';
+import ImagePreviewCell from '@/components/ImagePreviewCell/ImagePreviewCell';
+import ActiveStatusCell from '@/components/ActiveStatusCell/ActiveStatusCell';
 
 
 interface Countries {
@@ -24,22 +25,7 @@ interface Countries {
     };
 }
 
-export const ActiveStatusCell = ({ isActive }: { isActive: boolean }) => {
-    const [isChecked] = useState(isActive)
 
-
-    return (
-        <div className='flex justify-center gap-6 items-center'>
-
-
-            <div className={` ${isChecked? "bg-green-700/80": "bg-red-700/80"} text-white  rounded-2xl`}>
-                <div className={`py-1 px-2.5`} >
-                    {isChecked ? 'Active' : 'Desactive'}
-                </div>
-            </div>
-        </div>
-    )
-}
 
 const Countries = () => {
     const columns: ColumnDef<Countries>[] = [
@@ -49,11 +35,7 @@ const Countries = () => {
             cell: ({ row }) => {
                 const imageUrl = row.original.flag?.media;
                 return (
-                    <img
-                        src={imageUrl}
-                        alt={row.original.name}
-                        className="size-12 p-1 rounded-full mx-auto bg-slate-100 object-contain"
-                    />
+                    <ImagePreviewCell imageUrl={imageUrl} alt='flag' />
                 );
             }
         },

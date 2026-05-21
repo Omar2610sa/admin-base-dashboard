@@ -3,7 +3,6 @@ import BreadCrumb from "@/components/BreadCrumb/BreadCrumb"
 import type { ColumnDef } from "@tanstack/react-table"
 
 import { ArrowUpDown, Sliders } from "lucide-react"
-import { ActiveStatusCell } from "../Countries/Countries"
 import ShowDialog from "@/components/ShowDialog"
 import TableActions from "@/components/TableActions/TableActions"
 import useFetch from "@/hooks/useFetch"
@@ -11,6 +10,7 @@ import Loading from "@/components/Loading"
 import { DataTable } from "@/components/app/base-table/data-table"
 import { Button } from "@/components/ui/button"
 import ImagePreviewCell from "@/components/ImagePreviewCell/ImagePreviewCell"
+import ActiveStatusCell from "@/components/ActiveStatusCell/ActiveStatusCell"
 
 
 interface Slider {
@@ -138,7 +138,7 @@ const Slider = () => {
     return (
         <div className='flex flex-col gap-5 '>
             {/* BreadCrumb */}
-            <BreadCrumb path="Sliders" icon={Sliders}  />
+            <BreadCrumb path="Sliders" icon={Sliders} />
 
             {/* App Table */}
             <div>

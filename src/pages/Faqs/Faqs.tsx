@@ -2,11 +2,11 @@ import BreadCrumb from '@/components/BreadCrumb/BreadCrumb'
 import type { ColumnDef } from '@tanstack/react-table'
 import { BadgeQuestionMark } from 'lucide-react'
 
-import { ActiveStatusCell } from '../Countries/Countries'
 import Loading from '@/components/Loading'
 import useFetch from '@/hooks/useFetch'
 import { DataTable } from '@/components/app/base-table/data-table'
 import TableActions from '@/components/TableActions/TableActions'
+import ActiveStatusCell from '@/components/ActiveStatusCell/ActiveStatusCell'
 
 interface Faqs {
     id: number

@@ -4,10 +4,10 @@ import TableActions from '@/components/TableActions/TableActions'
 import { Button } from '@/components/ui/button'
 import type { ColumnDef } from '@tanstack/react-table'
 import { ArrowUpDown, LucideShoppingBag } from 'lucide-react'
-import { ActiveStatusCell } from '../Countries/Countries'
 import useFetch from '@/hooks/useFetch'
 import Loading from '@/components/Loading'
 import { DataTable } from '@/components/app/base-table/data-table'
+import ActiveStatusCell from '@/components/ActiveStatusCell/ActiveStatusCell'
 
 
 interface Brands {
