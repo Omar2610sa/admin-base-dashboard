@@ -5,11 +5,11 @@ import type { ColumnDef } from '@tanstack/react-table'
 import { ArrowUpDown, UsersIcon } from 'lucide-react'
 import { useState } from 'react'
 
-import { ActiveStatusCell } from '../Countries/Countries'
 import TableActions from '@/components/TableActions/TableActions'
 import Loading from '@/components/Loading'
 import useFetch from '@/hooks/useFetch'
 import { DataTable } from '@/components/app/base-table/data-table'
+import ActiveStatusCell from '@/components/ActiveStatusCell/ActiveStatusCell'
 
 interface Users {
     id: number
