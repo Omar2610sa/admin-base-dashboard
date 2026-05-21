@@ -1,0 +1,60 @@
+{
+    "arabic" : "Arabic",
+  "english" : "English",
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "home": "Home",
+    "sliders": "Sliders",
+    "faq": "FAQ",
+    "products": "Products",
+    "orders": "Orders",
+    "brands": "Brands",
+    "earning": "Earning",
+    "packages": "Packages",
+    "gifts": "Gifts",
+    "coupons": "Coupons",
+    "communications": "Communications",
+    "contacts": "Contacts",
+    "locations": "Locations",
+    "countries": "Countries",
+    "cities": "Cities",
+    "usersSection": "Users",
+    "role": "Role",
+    "supervisors": "Supervisors",
+    "users": "Users",
+    "notifications": "Notifications",
+    "adminNotifications": "Admin Notifications",
+    "notificationsUser": "Notifications",
+    "settings": "Settings"
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "sliders": "Sliders",
+    "faq": "FAQ",
+    "products": "Products",
+    "orders": "Orders",
+    "brands": "Brands",
+    "earning": "Earning",
+    "packages": "Packages",
+    "gifts": "Gifts",
+    "coupons": "Coupons",
+    "communications": "Communications",
+    "contacts": "Contacts",
+    "locations": "Locations",
+    "countries": "Countries",
+    "cities": "Cities",
+    "usersSection": "Users",
+    "role": "Role",
+    "supervisors": "Supervisors",
+    "users": "Users",
+    "notifications": {
+      "adminNotifications": "Admin Notifications",
+      "notificationsUser": "Notifications"
+    },
+    "settings": {
+      "generalSettings": "General Settings"
+    }
+  }
+}
+

@@ -10,13 +10,14 @@ import {
 } from "@/components/ui/breadcrumb"
 import { useState } from "react"
 import { GiftIcon, Home, Layout, User } from "lucide-react"
+import { useTranslation } from "react-i18next"
 
 // className='grid grid-cols-1 lg:grid-cols-2 2xl:grid-cols-4 gap-4'
 
 const HomePage = () => {
     const [activeTab, setActiveTab] = useState<'all' | 'users' | 'layouts'>('all')
 
-    
+    const {t} = useTranslation()
 
 // Tabs
 const tabs = [
@@ -52,7 +53,7 @@ const tabs = [
                 <BreadcrumbList>
                     <BreadcrumbItem className="flex justify-between gap-2 items-center">
                         <Home className="text-foreground w-5 h-5" />
-                        <BreadcrumbPage className="text-lg font-normal" >Home</BreadcrumbPage>
+                        <BreadcrumbPage className="text-lg font-normal" >{t('breadcrumb.home')}</BreadcrumbPage>
                     </BreadcrumbItem>
                 </BreadcrumbList>
             </Breadcrumb>

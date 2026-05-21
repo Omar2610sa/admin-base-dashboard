@@ -1,4 +1,4 @@
-import { Bell, Globe, LogOut, User } from 'lucide-react'
+import { Bell, LogOut, User } from 'lucide-react'
 import { Input } from "@/components/ui/input"
 import { Avatar } from '../ui/avatar'
 import {
@@ -12,15 +12,14 @@ import {
 } from "../ui/dropdown-menu"
 import { ModeToggle } from '../ui/mode-toggle'
 import { Button } from '../ui/button'
+import LanguageSwitcher from '@/components/i18n/LanguageSwitcher'
 
 import { useNavigate } from 'react-router-dom';
 import { SidebarInset, SidebarTrigger } from '../ui/sidebar'
 
 const Navbar = () => {
-
-
     const navigate = useNavigate()
-    // HandleLogut
+
     const handleLogout = async () => {
         localStorage.removeItem('token_bablyon');
         navigate('/login');
@@ -29,7 +28,6 @@ const Navbar = () => {
     return (
         <nav className='flex py-4 px-6 items-center  justify-between border border-b'>
             <div className='flex justify-between  items-center gap-5'>
-
 
                 {/* Input serach */}
                 <div className="relative hidden md:block" data-slot="popover-anchor"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-search absolute start-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground z-10" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
@@ -49,9 +47,7 @@ const Navbar = () => {
                 <ModeToggle />
 
                 {/* Languages */}
-                <Button size="lg" variant="ghost">
-                    <Globe className="size-5" />
-                </Button>
+                <LanguageSwitcher />
 
                 {/* Notifiactions */}
                 <Button size="lg" variant="ghost" className='relative'>
@@ -74,7 +70,7 @@ const Navbar = () => {
                             </DropdownMenuLabel>
                             <DropdownMenuSeparator />
 
-                            <DropdownMenuItem onClick={() => navigate("/profile")}><User className='h-[1.2rem] w-[1.2rem] mr-2' /> Profile</DropdownMenuItem>
+                            <DropdownMenuItem onClick={() => navigate("/profile")}> <User className='h-[1.2rem] w-[1.2rem] mr-2' /> Profile</DropdownMenuItem>
                             <DropdownMenuSeparator />
                             <DropdownMenuItem onClick={handleLogout} variant='destructive'><LogOut className='h-[1.2rem] w-[1.2rem] mr-2' /> Logout</DropdownMenuItem>
                         </DropdownMenuGroup>
@@ -86,3 +82,4 @@ const Navbar = () => {
 }
 
 export default Navbar
+

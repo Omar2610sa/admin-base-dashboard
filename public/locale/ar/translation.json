@@ -1,0 +1,61 @@
+{
+  "arabic" : "عربي",
+  "english" : "إنجليزي",
+  "sidebar": {
+    "dashboard": "لوحة التحكم",
+    "home": "الرئيسية",
+    "sliders": "الشرائح",
+    "faq": "الأسئلة الشائعة",
+    "products": "المنتجات",
+    "orders": "الطلبات",
+    "brands": "العلامات",
+    "earning": "الأرباح",
+    "packages": "الباقات",
+    "gifts": "الهدايا",
+    "coupons": "الكوبونات",
+    "communications": "التواصل",
+    "contacts": "جهات الاتصال",
+    "locations": "المواقع",
+    "countries": "الدول",
+    "cities": "المدن",
+    "usersSection": "المستخدمون",
+    "role": "الأدوار",
+    "supervisors": "المشرفون",
+    "users": "المستخدمون",
+    "notifications": "الإشعارات",
+    "adminNotifications": "إشعارات الإدارة",
+    "notificationsUser": "الإشعارات",
+    "settings": "الإعدادات"
+  }
+  ,
+  "breadcrumb": {
+    "home": "الرئيسية",
+    "dashboard": "لوحة التحكم",
+    "sliders": "الشرائح",
+    "faq": "الأسئلة الشائعة",
+    "products": "المنتجات",
+    "orders": "الطلبات",
+    "brands": "العلامات",
+    "earning": "الأرباح",
+    "packages": "الباقات",
+    "gifts": "الهدايا",
+    "coupons": "الكوبونات",
+    "communications": "التواصل",
+    "contacts": "جهات الاتصال",
+    "locations": "المواقع",
+    "countries": "الدول",
+    "cities": "المدن",
+    "usersSection": "المستخدمون",
+    "role": "الأدوار",
+    "supervisors": "المشرفون",
+    "users": "المستخدمون",
+    "notifications": {
+      "adminNotifications": "إشعارات الإدارة",
+      "notificationsUser": "الإشعارات"
+    },
+    "settings": {
+      "generalSettings": "الإعدادات العامة"
+    }
+  }
+}
+

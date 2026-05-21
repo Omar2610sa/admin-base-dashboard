@@ -11,6 +11,7 @@ import { DataTable } from "@/components/app/base-table/data-table"
 import { Button } from "@/components/ui/button"
 import ImagePreviewCell from "@/components/ImagePreviewCell/ImagePreviewCell"
 import ActiveStatusCell from "@/components/ActiveStatusCell/ActiveStatusCell"
+import { useTranslation } from "react-i18next"
 
 
 interface Slider {
@@ -130,6 +131,10 @@ const columns: ColumnDef<Slider>[] = [
 ]
 
 const Slider = () => {
+    const {t} = useTranslation()
+
+
+    // Fetching Data
     const { data: slider, loading } = useFetch<Slider[]>("/dashboard/admin/sliders");
     if (loading) return <Loading />
     const data: Slider[] = slider || [];
@@ -138,7 +143,7 @@ const Slider = () => {
     return (
         <div className='flex flex-col gap-5 '>
             {/* BreadCrumb */}
-            <BreadCrumb path="Sliders" icon={Sliders} />
+            <BreadCrumb path={t('breadcrumb.sliders')} icon={Sliders} />
 
             {/* App Table */}
             <div>

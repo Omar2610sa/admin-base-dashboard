@@ -147,7 +147,7 @@ function SidebarProvider({
 }
 
 function Sidebar({
-  side = "left",
+  side ,
   variant = "sidebar",
   collapsible = "offcanvas",
   className,

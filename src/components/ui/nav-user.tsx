@@ -62,7 +62,7 @@ export function NavUser({
                 <AvatarImage src={user.avatar} alt={user.name} />
                 <AvatarFallback className="rounded-lg text-white bg-sidebar-accent">SA</AvatarFallback>
               </Avatar>
-              <div className="grid flex-1 text-left text-sm leading-tight">
+              <div className="grid  text-sm leading-tight">
                 {
                   profile?.full_name ?
                     <span className="truncate font-medium">{profile?.full_name}</span>
@@ -78,7 +78,7 @@ export function NavUser({
 
                 }
               </div>
-              <ChevronDown className="ml-auto size-4" />
+              <ChevronDown className="ml-auto  size-4" />
             </SidebarMenuButton>
           </DropdownMenuTrigger>
           <DropdownMenuContent
