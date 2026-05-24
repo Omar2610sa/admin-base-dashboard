@@ -1,6 +1,6 @@
 {
-  "arabic" : "عربي",
-  "english" : "إنجليزي",
+  "arabic": "عربي",
+  "english": "إنجليزي",
   "sidebar": {
     "dashboard": "لوحة التحكم",
     "home": "الرئيسية",
@@ -26,8 +26,7 @@
     "adminNotifications": "إشعارات الإدارة",
     "notificationsUser": "الإشعارات",
     "settings": "الإعدادات"
-  }
-  ,
+  },
   "breadcrumb": {
     "home": "الرئيسية",
     "dashboard": "لوحة التحكم",
@@ -56,6 +55,14 @@
     "settings": {
       "generalSettings": "الإعدادات العامة"
     }
+  },
+  "home": {
+    "welcome": "مرحباً بعودتك",
+    "description": "إليك ما يحدث مع موقعك اليوم",
+    "totalRevenue" : "مجموع الأرباح"
+  }
+  ,
+  "tablist" : {
+    "all" : "الكل"
   }
 }
-

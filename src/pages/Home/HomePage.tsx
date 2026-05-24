@@ -43,7 +43,6 @@ const tabs = [
 
     },
 ]
-
     return (
 
         <div className="flex flex-col gap-5">
@@ -59,7 +58,7 @@ const tabs = [
             </Breadcrumb>
 
             {/* Welcome Back card */}
-            <CardBanner title="Welcome Back" description="Here's what's happening with your Website today." />
+            <CardBanner title={t('home.welcome')} description={t('home.description')} totalRevenue={t('home.totalRevenue')} />
 
             {/* Tablist */}
             <Tablist value={activeTab} tabs={tabs} onValueChange={(v) => setActiveTab(v as 'all' | 'users' | 'layouts')} />

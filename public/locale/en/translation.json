@@ -55,6 +55,12 @@
     "settings": {
       "generalSettings": "General Settings"
     }
+  },
+  "home":{
+    "welcome": "Welcome Back",
+    "description": "Here's what's happening with your Website today.",
+    "totalRevenue" : "Total Revenue"
+    
   }
 }
 
