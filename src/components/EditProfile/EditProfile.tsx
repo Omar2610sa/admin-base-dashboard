@@ -12,6 +12,7 @@ import Loading from "../Loading"
 import api from "@/APis/Axios"
 import { SuccessAlert } from "../Alerts/SuccessAlert"
 import { UnSuccessAlert } from "../Alerts/UnSuccessAlert"
+import { useTranslation } from "react-i18next"
 
 
 // Type Profile
@@ -41,7 +42,7 @@ const validationSchema = Yup.object({
 const EditProfile = () => {
     const navigate = useNavigate();
 
-
+    const {t} = useTranslation()
 
     const { data: profile, loading } = useFetch<Proflie>(
         `/dashboard/admin/profile`
@@ -95,7 +96,7 @@ const EditProfile = () => {
 
                     <Card>
                         <CardHeader>
-                            <CardTitle>Edit Profile</CardTitle>
+                            <CardTitle>{t('profile.editProfile')}</CardTitle>
                         </CardHeader>
                         <CardContent className="flex flex-col gap-5">
                             {/* <div>
@@ -116,7 +117,7 @@ const EditProfile = () => {
 
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                                 <div>
-                                    <FieldLabel>Name</FieldLabel>
+                                    <FieldLabel>{t('profile.Name')}</FieldLabel>
                                     <FieldContent>
                                         <Input
                                             id="full_name"
@@ -134,7 +135,7 @@ const EditProfile = () => {
                                 </div>
 
                                 <div>
-                                    <FieldLabel>Email</FieldLabel>
+                                    <FieldLabel>{t('profile.Email')}</FieldLabel>
                                     <FieldContent>
                                         <Input
                                             id="email"
@@ -153,7 +154,7 @@ const EditProfile = () => {
                             </div>
 
                             <div>
-                                <FieldLabel>Phone</FieldLabel>
+                                <FieldLabel>{t('profile.Phone')}</FieldLabel>
                                 <FieldContent>
                                     <Input
                                         id="phone"
@@ -171,7 +172,7 @@ const EditProfile = () => {
                             </div>
 
                             <div>
-                                <FieldLabel>Phone Code</FieldLabel>
+                                <FieldLabel>{t('profile.phoneCode')}</FieldLabel>
                                 <FieldContent>
                                     <Input
                                         id="phone_code"
@@ -190,7 +191,7 @@ const EditProfile = () => {
                         </CardContent>
                         <CardFooter className='flex justify-between'>
                             <Button className="bg-sidebar-accent" type="submit" disabled={isSubmitting}>
-                                {isSubmitting ? 'Saving...' : 'Save Changes'}
+                                {isSubmitting ? t('profile.saving') : t('profile.saveChanges')}
                             </Button>
                             <Button
                                 variant='destructive'
@@ -198,7 +199,7 @@ const EditProfile = () => {
                                 disabled={isSubmitting}
                                 onClick={() => navigate("/home")}
                             >
-                                Cancel
+                                {t('profile.cancel')}
                             </Button>
                         </CardFooter>
                     </Card>

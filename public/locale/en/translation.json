@@ -61,6 +61,18 @@
     "description": "Here's what's happening with your Website today.",
     "totalRevenue" : "Total Revenue"
     
+  },
+  "profile" : {
+    "PersonalInformation" : "Personal Information",
+    "Name" : "Name",
+    "Email" : "Email",
+    "Phone" : "Phone",
+    "Gender" : "Gender",
+    "editProfile" : "Edit Profile",
+    "phoneCode" : "Phone Code",
+    "saveChanges" : "Save Changes",
+    "cancel" : "Cancel",
+    "saving" : "Saving..."
   }
 }
 

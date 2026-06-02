@@ -60,8 +60,19 @@
     "welcome": "مرحباً بعودتك",
     "description": "إليك ما يحدث مع موقعك اليوم",
     "totalRevenue" : "مجموع الأرباح"
-  }
-  ,
+  },
+  "profile" : {
+    "PersonalInformation" : "المعلومات الشخصية",
+    "Name" : "الاسم",
+    "Email" : "البريد الإلكتروني",
+    "Phone" : "الهاتف",
+    "Gender" : "الجنس",
+    "editProfile" : "تعديل الملف الشخصي",
+    "phoneCode" : "كود الهاتف",
+    "saveChanges" : "حفظ التغييرات",
+    "cancel" : "إلغاء",
+    "saving" : "جارٍ الحفظ..."
+  },
   "tablist" : {
     "all" : "الكل"
   }

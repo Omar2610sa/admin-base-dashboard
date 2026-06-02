@@ -8,6 +8,7 @@ import useFetch from '@/hooks/useFetch'
 import Loading from '@/components/Loading'
 
 
+
 interface Profile {
   id: number
   full_name: string
@@ -17,6 +18,7 @@ interface Profile {
 }
 
 const Profile =  () => {
+
   const [activeTab, setActiveTab] = useState('profile')
   const { data: profile, loading } =  useFetch<Profile>("/dashboard/admin/profile")
   if (loading) return <Loading />
