@@ -113,7 +113,7 @@ export function DataTable<TData, TValue>({
             </div>
             <div className="overflow-hidden hidden md:block rounded-md border">
                 {/* Table */}
-                <Table className=" text-center ">
+                <Table className=" text-center bg-sidebar">
                     <TableHeader >
                         {table.getHeaderGroups().map((headerGroup) => (
                             <TableRow key={headerGroup.id}>
@@ -159,7 +159,7 @@ export function DataTable<TData, TValue>({
 
             </div>
 
-            <div className="space-y-3 md:hidden">
+            <div className="space-y-3 md:hidden ">
 
                 {!isEmpty ? (
                     <div className="space-y-6">
@@ -167,7 +167,7 @@ export function DataTable<TData, TValue>({
                         {rows.map((row) => (
                             <div
                                 key={row.id}
-                                className="rounded-xl border border-sidebar-accent bg-card shadow-sm"
+                                className="rounded-xl border border-sidebar-accent bg-sidebar shadow-sm"
                             >
                                 {row.getVisibleCells().map((cell) => (
                                     <div

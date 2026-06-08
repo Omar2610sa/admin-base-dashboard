@@ -19,10 +19,12 @@ const ShowDialog = ({ title }: ShowDialogProps) => {
                 <Button variant="outline"><Eye /></Button>
             </DialogTrigger>
             <DialogContent showCloseButton={false}>
-                <DialogHeader>
-                    <DialogTitle>{title}</DialogTitle>
-
+                <DialogHeader className="">
+                <h3 className="text-lg text-sidebar-accent font-semibold ">
+                    Description
+                </h3>
                 </DialogHeader>
+                    <DialogTitle className="">{title}</DialogTitle>
             </DialogContent>
         </Dialog>
     )

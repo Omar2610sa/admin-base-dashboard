@@ -26,7 +26,7 @@ const Navbar = () => {
     };
 
     return (
-        <nav className='flex py-4 px-6 items-center  justify-between border border-b'>
+        <nav className='flex py-4 px-6 items-center  justify-between border bg-sidebar border-b'>
             <div className='flex justify-between  items-center gap-5'>
 
                 {/* Input serach */}
